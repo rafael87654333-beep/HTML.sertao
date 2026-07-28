@@ -75,7 +75,7 @@ nav a:hover{
     
     background: linear-gradient(rgba(0,0,0,.55),
     rgba(0,0,0,.55)),
-    url("img/banner.jpg") center center/cover;
+    url("imagens/WhatsApp\ Image\ 2026-07-27\ at\ 18.51.44.jpeg") center center/cover;
 
     display: flex;
     align-items: center;
@@ -83,9 +83,17 @@ nav a:hover{
     padding: 0 8%;
 }
 
-.hero-content img{ }
-   
+.hero-content {
+  max-width: 500px;
+}
 
+.letra { 
+    height: 100vh;
+}
+   
+.botoes{
+    height: auto;
+}
 
 
 

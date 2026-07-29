@@ -1,3 +1,6 @@
+console.log(cards);
+console.log(btnAnterior);
+console.log(btnProximo);
 // ================================
 // MENU MOBILE
 // ================================
@@ -59,53 +62,28 @@ window.addEventListener("scroll", () => {
 // ================================
 
 const cards = document.querySelector(".cards");
-
 const btnProximo = document.querySelector(".proximo");
-
 const btnAnterior = document.querySelector(".anterior");
-
 let posicao = 0;
-
 const larguraCard = 250;
-
-
 // Próximo
-
 btnProximo.addEventListener("click", ()=>{
-
     posicao += larguraCard;
-
     cards.scrollTo({
-
         left: posicao,
-
         behavior:"smooth"
-
     });
-
 });
-
-
 // Anterior
-
 btnAnterior.addEventListener("click", ()=>{
-
     posicao -= larguraCard;
-
     if(posicao < 0){
-
         posicao = 0;
-
     }
-
     cards.scrollTo({
-
         left: posicao,
-
         behavior:"smooth"
-
     });
-
 });
 
 
